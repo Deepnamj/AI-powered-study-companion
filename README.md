@@ -164,18 +164,6 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Extending the Project
-
-Some ideas to take this further:
-
-- **Add a topic history sidebar** — list every concept the user has studied in the session
-- **Export to PDF** — let users save a concept breakdown as a study sheet
-- **Quiz mode** — after explaining a topic, automatically quiz the user on it
-- **Difficulty selector** — beginner / intermediate / advanced explanation depth
-- **Custom persona** — let users pick a teaching style (Socratic, concise, story-based)
-
----
-
 ## 📄 License
 
 MIT — free to use, modify, and build on.
