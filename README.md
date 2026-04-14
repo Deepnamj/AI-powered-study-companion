@@ -154,6 +154,10 @@ langchain
 langchain-openai
 langchain-community
 openai
+
+pypdf
+faiss-cpu
+python-dotenv
 ```
 
 Save as `requirements.txt` and install with:
