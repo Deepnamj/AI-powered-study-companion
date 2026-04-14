@@ -1,4 +1,3 @@
-# AI-powered-study-companion
 # 🎓 Study Sensei — AI-Powered Study Helper
 
 > **Not just answers. Deep understanding.**
