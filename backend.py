@@ -4,6 +4,7 @@
 # This file contains ALL the AI / LangChain logic.
 # It has NO Streamlit code — it is pure Python.
 # The frontend (app.py) imports and calls these functions.
+#this is a backend file
 # ============================================================
 
 from typing import Optional
